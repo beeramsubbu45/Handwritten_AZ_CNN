@@ -1,0 +1,9 @@
+# Python 3.10, 3.11 or 3.12 recommended (64-bit)
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+reportlab
+# tkinter comes with the standard Python installer for Windows (no install needed)
